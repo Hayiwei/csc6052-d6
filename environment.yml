@@ -1,0 +1,4 @@
+name: csc6052-d6
+channels: [conda-forge]
+dependencies:
+  - python=3.13.9

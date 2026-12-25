@@ -1,0 +1,25 @@
+{
+  "model": "Qwen3-14B-Q8_0",
+  "model_sha256": "a0dfe649137410b7d82f06a209240508e218f32f5b6fd81b69d6932160cfcd9d",
+  "model_source": "https://modelscope.cn/models/Qwen/Qwen3-14B-GGUF/resolve/4195fe4e5e948e7d4c63e2eaa672a3a8338b4b8b/Qwen3-14B-Q8_0.gguf",
+  "runtime": "llama.cpp b12359, CUDA 13.5, reasoning off, jinja template, one slot",
+  "parameters": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "max_tokens": 192,
+    "stream": false
+  },
+  "seeds": [
+    6052,
+    6053,
+    6054
+  ],
+  "order_seed": 4138,
+  "subset_seed": 8124,
+  "audit_seed": 2207,
+  "probe_seed": 7784,
+  "extension_order_seed": 86153
+}

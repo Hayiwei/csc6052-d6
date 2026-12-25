@@ -1,0 +1,7 @@
+﻿task,kind,submitted,length_and_format,min_words,max_words
+TEST-30,rewrite,7,7,26,31
+TEST-02,rewrite,7,7,26,28
+TEST-07,rewrite,7,7,28,30
+TEST-16,rewrite,7,7,25,30
+TEST-13,rewrite,7,7,16,19
+TEST-21,clarification,7,NA,NA,NA
